@@ -37,6 +37,12 @@ source of truth, and the widget should read the same `simple`, `mixed`, and `adv
 
 ## What we observed
 
+**The medium panel's legend tracks the current hour.** Confirmed on the phone: `√49 = 7` at
+7:11, then `2³ = 8` at 8:51. This is the best idea the prototype produced, and it quietly
+solves the time-resolution problem below — the hands only approximate the minute, but the
+panel states the hour exactly, so the widget is never ambiguous about what time it is. Carry
+it into the native version deliberately rather than rediscovering it.
+
 **Crowding is the constraint, not the glyphs.** `√121` and `∛27` render perfectly legibly at
 small size. They become unreadable only when twelve of them compete for the same ring. This
 matters: the instinct is to restrict small widgets to simple arithmetic, and that's the wrong
@@ -68,12 +74,6 @@ tap would have burned a daily request budget; in a native widget it would mean a
 on every tap. Neither is acceptable for what should be an instant interaction.
 
 ## Open questions
-
-**Does the medium panel show the current hour's equation, or a random one?** At 7:11 the
-prototype showed `√49 = 7`, which may have been coincidence. If it's deliberate it's the best
-idea in the whole prototype: the panel teaches you to read the face *and* tells you the hour,
-and it stays correct even when the hands are a minute off. Make it deliberate in the native
-version regardless.
 
 **Should the panel show the answer or hide it?** `√49 = 7` is a legend, and it helps a new
 user understand what they're looking at. `√49 = ?` is a quiz, and it turns the widget into a
